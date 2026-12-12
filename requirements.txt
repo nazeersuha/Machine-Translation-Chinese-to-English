@@ -1,0 +1,8 @@
+torch
+transformers
+sentencepiece
+sacrebleu
+pandas
+numpy
+scikit-learn
+matplotlib
